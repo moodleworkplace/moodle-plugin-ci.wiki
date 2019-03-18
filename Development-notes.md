@@ -21,6 +21,11 @@ Notice that at step 3 a copy of `moodle-plugin-ci` is created in your Moodle, so
 
 Once finished, just delete `moodle-plugin-ci`.
 
+## Deploying on moodlesp repo
+
+1. Submit your changes in PR to https://github.com/moodlesp/moodle-plugin-ci
+2. Once merged, you need to tag changes on master, so that plugins which are using our repo would pick those changes. It is suggested to use 4 digits version, e.g if upstream one is `2.5.0`, tag yours as `2.5.0.1`. This will allow not to clash versioning with upstream master and switch to higher version when there is a new release.
+
 ## Upstream submission
 
 Before submitting upstream make sure you run `make test`, this may fix style issues in the code if you have them and highlight other problems.
